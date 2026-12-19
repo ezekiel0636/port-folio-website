@@ -1,0 +1,303 @@
+/* Main website styling */
+
+body {
+  background-color: #0b1120;
+
+  background-image:
+    radial-gradient(circle at 15% 20%, rgba(37, 99, 235, 0.2), transparent 35%),
+    radial-gradient(
+      circle at 85% 30%,
+      rgba(34, 211, 238, 0.12),
+      transparent 35%
+    ),
+    radial-gradient(circle at 50% 90%, rgba(139, 92, 246, 0.1), transparent 40%);
+
+  color: #f8fafc;
+}
+
+/*h1 style */
+h1 {
+  color: #faf8f8;
+
+  font-size: 30px;
+}
+/*paragraph style*/
+p {
+  color: #f8f4f4;
+
+  font-size: 16px;
+}
+
+/*buttons*/
+button{
+    background: rgba(245, 242, 242, 0.936);
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  border-radius: 20px;
+
+  padding: 30px;
+}
+
+.aboutsection{
+  background: rgba(255, 255, 255, 0.05);
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  border-radius: 20px;
+
+  padding: 30px;
+}
+
+.homesection {
+  background: rgba(255, 255, 255, 0.05);
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  border-radius: 20px;
+
+  padding: 30px;
+}
+
+.services-section {
+  background: rgba(255, 255, 255, 0.05);
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  border-radius: 20px;
+
+  padding: 30px;
+}
+
+.blog-section {
+  background: rgba(255, 255, 255, 0.05);
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  border-radius: 20px;
+
+  padding: 30px;
+}
+
+.contact-section {
+  background: rgba(255, 255, 255, 0.05);
+
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(255, 255, 255, 0.12);
+
+  border-radius: 20px;
+
+  padding: 30px;
+}
+
+
+/*header*/
+.site-header {
+    display: flex;
+    justify-content:space-evenly;
+    align-items: center;
+    padding: 20px 6%;
+    background: rgba(11, 17, 32, 0.75);
+    backdrop-filter: blur(16px);
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    position:sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #CBD5E1;
+    text-decoration: none;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #38BDF8;
+}
+
+.cv-button {
+    padding: 11px 18px;
+    color: white;
+    text-decoration: none;
+    background: rgba(37, 99, 235, 0.25);
+    border: 1px solid #38BDF8;
+    border-radius: 10px;
+    transition: 0.3s;
+}
+
+.cv-button:hover {
+    background: #2563EB;
+}
+
+
+/* CONTACT SECTION */
+
+.contact-section {
+    padding: 100px 8%;
+    background: #0B1120;
+    color: #F8FAFC;
+    text-align: center;
+}
+
+/* Section heading */
+
+.contact-section h2 {
+    font-size: 42px;
+    margin-bottom: 15px;
+    color: #F8FAFC;
+}
+
+.contact-section > p {
+    color: #CBD5E1;
+    font-size: 16px;
+    line-height: 1.7;
+    max-width: 600px;
+    margin: 10px auto;
+}
+
+/* Contact form */
+
+.contact-section form {
+    
+    max-width: 400px;  /* Makes the form narrower */
+    margin: 20px auto 0;
+    padding: 15px;    /* Reduces internal spacing */
+
+
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 20px;
+
+    backdrop-filter: blur(18px);
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+
+    text-align: left;
+}
+
+/* Labels */
+
+.contact-section label {
+    display: inline-block;
+    color: #CBD5E1;
+    font-size: 14px;
+    font-weight: 500;
+    margin-bottom: 9px;
+}
+
+/* Input fields */
+
+.contact-section input,
+.contact-section select,
+.contact-section textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px 16px;
+    margin-top: 5px;
+    margin-bottom: 18px;
+
+    background: rgba(11, 17, 32, 0.75);
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 10px;
+
+    color: #F8FAFC;
+    font-size: 14px;
+    font-family: inherit;
+
+    outline: none;
+    transition: 0.3s;
+}
+
+/* Placeholder */
+
+.contact-section input::placeholder,
+.contact-section textarea::placeholder {
+    color: #64748B;
+}
+
+/* Dropdown options */
+
+.contact-section select option {
+    background: #101827;
+    color: #F8FAFC;
+}
+
+/* Focus effect */
+
+.contact-section input:focus,
+.contact-section select:focus,
+.contact-section textarea:focus {
+    border-color: #38BDF8;
+    box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.1);
+}
+
+/* Textarea */
+
+.contact-section textarea {
+    resize: vertical;
+    min-height: 150px;
+}
+
+/* Submit button */
+
+.contact-section button {
+    width: 100%;
+    padding: 15px;
+
+    background: linear-gradient(120deg, #2563EB, #0891B2);
+    color: white;
+
+    border: none;
+    border-radius: 10px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-section button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(37, 99, 235, 0.3);
+}
+
+/* MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+
+    .contact-section {
+        padding: 70px 5%;
+    }
+
+    .contact-section h2 {
+        font-size: 32px;
+    }
+
+    .contact-section form {
+        padding: 25px 20px;
+    }
+}
