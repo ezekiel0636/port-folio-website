@@ -301,3 +301,36 @@ button{
         padding: 25px 20px;
     }
 }
+
+
+/* FOOTER SOCIAL ICONS */
+.footer-socials {
+    display: flex;
+    align-items: center;
+    gap: 18px;
+}
+
+.footer-socials a {
+    width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+    color: inherit;
+    font-size: 21px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.footer-socials a:hover {
+    transform: translateY(-5px);
+    color: #3988ff;
+    background: rgba(57, 136, 255, 0.12);
+}
+
+.footer-socials a:focus-visible {
+    outline: 2px solid #3988ff;
+    outline-offset: 4px;
+}
+
